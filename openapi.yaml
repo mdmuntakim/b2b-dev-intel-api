@@ -1,0 +1,179 @@
+openapi: 3.0.3
+info:
+  title: Global Tech & AI Startup Ecosystem API
+  description: >-
+    High-Demand B2B Data Feed for SaaS founders, VC scouts, market analysts, and developer tool creators. 
+    Provides daily updated intelligence on fast-growing AI/DevTools repositories, trending tech product launches, 
+    and system status feeds.
+  version: 1.0.0
+  contact:
+    name: API Support
+    url: https://github.com/mdmuntakim/b2b-dev-intel-api
+servers:
+  - url: https://mdmuntakim.github.io/b2b-dev-intel-api
+    description: Production GitHub Pages Live Server
+paths:
+  /v1/trending-ai-repos.json:
+    get:
+      summary: Get Trending AI & DevTools Repositories
+      description: Returns top fast-growing AI and DevTools repositories with stars, license, growth velocity, and tags.
+      operationId: getTrendingAIRepos
+      responses:
+        '200':
+          description: A list of trending AI and developer tool repositories.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TrendingRepo'
+              example:
+                - id: 852930481
+                  name: "open-swe"
+                  full_name: "open-swe/open-swe"
+                  owner: "open-swe"
+                  html_url: "https://github.com/open-swe/open-swe"
+                  description: "Open-source autonomous software engineering agent system."
+                  stars: 1250
+                  forks: 140
+                  open_issues: 12
+                  language: "Python"
+                  topics:
+                    - "ai"
+                    - "agents"
+                    - "devtools"
+                  license: "MIT"
+                  created_at: "2026-11-15T10:00:00Z"
+                  updated_at: "2026-12-27T12:00:00Z"
+                  growth_velocity_stars_per_day: 29.76
+  /v1/b2b-tech-launches.json:
+    get:
+      summary: Get B2B Tech Product Launches & Discussions
+      description: Returns curated daily B2B tech launches, developer articles, and high-engagement ecosystem discussions.
+      operationId: getB2BTechLaunches
+      responses:
+        '200':
+          description: A list of recent B2B product launches and discussions.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TechLaunch'
+              example:
+                - id: "hn-4239102"
+                  title: "Show HN: Fast Vector Search Database in C++"
+                  source: "Hacker News"
+                  url: "https://news.ycombinator.com/item?id=4239102"
+                  hn_discussion_url: "https://news.ycombinator.com/item?id=4239102"
+                  author: "techbuilder"
+                  score: 340
+                  comments_count: 85
+                  engagement_score: 510
+                  category: "Product Launch"
+                  published_at: "2026-12-27T08:30:00Z"
+  /v1/status.json:
+    get:
+      summary: API Health Check & Uptime Metadata
+      description: Operational health status and last UTC update timestamp for uptime monitoring.
+      operationId: getApiStatus
+      responses:
+        '200':
+          description: Operational status details.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiStatus'
+              example:
+                status: "operational"
+                api_name: "Global Tech & AI Startup Ecosystem API"
+                version: "1.0.0"
+                last_updated_utc: "2026-12-27T14:36:00.000000+00:00"
+                endpoints:
+                  - "/v1/trending-ai-repos.json"
+                  - "/v1/b2b-tech-launches.json"
+                  - "/v1/status.json"
+                data_freshness: "Updated every 6 hours automatically via GitHub Actions"
+                license: "Public Data Feed - Open Access"
+
+components:
+  schemas:
+    TrendingRepo:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        full_name:
+          type: string
+        owner:
+          type: string
+        html_url:
+          type: string
+        description:
+          type: string
+        stars:
+          type: integer
+        forks:
+          type: integer
+        open_issues:
+          type: integer
+        language:
+          type: string
+        topics:
+          type: array
+          items:
+            type: string
+        license:
+          type: string
+        created_at:
+          type: string
+        updated_at:
+          type: string
+        growth_velocity_stars_per_day:
+          type: number
+    TechLaunch:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        source:
+          type: string
+        url:
+          type: string
+        hn_discussion_url:
+          type: string
+        author:
+          type: string
+        score:
+          type: integer
+        comments_count:
+          type: integer
+        engagement_score:
+          type: integer
+        category:
+          type: string
+        published_at:
+          type: string
+    ApiStatus:
+      type: object
+      properties:
+        status:
+          type: string
+        api_name:
+          type: string
+        version:
+          type: string
+        last_updated_utc:
+          type: string
+        endpoints:
+          type: array
+          items:
+            type: string
+        data_freshness:
+          type: string
+        license:
+          type: string
