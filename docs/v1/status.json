@@ -2,7 +2,7 @@
   "status": "operational",
   "api_name": "Global Tech & AI Startup Ecosystem API",
   "version": "1.0.0",
-  "last_updated_utc": "2026-12-27T08:36:01.621761+00:00",
+  "last_updated_utc": "2026-12-29T01:36:55.948372+00:00",
   "endpoints": [
     "/v1/trending-ai-repos.json",
     "/v1/b2b-tech-launches.json",
