@@ -6,8 +6,8 @@
     "owner": "deepseek-ai",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 303686,
-    "forks": 38289,
+    "stars": 303850,
+    "forks": 38305,
     "open_issues": 0,
     "language": "TypeScript",
     "topics": [
@@ -18,8 +18,8 @@
     ],
     "license": "MIT",
     "created_at": "2026-08-13T11:56:32Z",
-    "updated_at": "2027-01-01T19:34:44Z",
-    "growth_velocity_stars_per_day": 2153.8
+    "updated_at": "2027-01-02T05:28:42Z",
+    "growth_velocity_stars_per_day": 2154.96
   },
   {
     "id": 1209966933,
@@ -28,9 +28,9 @@
     "owner": "morluto",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 519266,
-    "forks": 122536,
-    "open_issues": 1123,
+    "stars": 519754,
+    "forks": 122587,
+    "open_issues": 1132,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -56,8 +56,25 @@
     ],
     "license": "MIT",
     "created_at": "2026-04-14T00:51:32Z",
-    "updated_at": "2027-01-01T19:36:24Z",
-    "growth_velocity_stars_per_day": 1981.93
+    "updated_at": "2027-01-02T05:29:56Z",
+    "growth_velocity_stars_per_day": 1976.25
+  },
+  {
+    "id": 1148788086,
+    "name": "skills",
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "html_url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "stars": 365125,
+    "forks": 30862,
+    "open_issues": 241,
+    "language": "Shell",
+    "topics": [],
+    "license": "MIT",
+    "created_at": "2026-02-03T11:15:53Z",
+    "updated_at": "2027-01-02T05:29:19Z",
+    "growth_velocity_stars_per_day": 1099.77
   },
   {
     "id": 1266797999,
@@ -66,8 +83,8 @@
     "owner": "DietrichGebert",
     "html_url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 223732,
-    "forks": 13379,
+    "stars": 223999,
+    "forks": 13404,
     "open_issues": 508,
     "language": "JavaScript",
     "topics": [
@@ -84,25 +101,8 @@
     ],
     "license": "MIT",
     "created_at": "2026-06-12T00:52:37Z",
-    "updated_at": "2027-01-01T19:35:49Z",
-    "growth_velocity_stars_per_day": 1102.13
-  },
-  {
-    "id": 1148788086,
-    "name": "skills",
-    "full_name": "mattpocock/skills",
-    "owner": "mattpocock",
-    "html_url": "https://github.com/mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 364530,
-    "forks": 30830,
-    "open_issues": 241,
-    "language": "Shell",
-    "topics": [],
-    "license": "MIT",
-    "created_at": "2026-02-03T11:15:53Z",
-    "updated_at": "2027-01-01T19:36:52Z",
-    "growth_velocity_stars_per_day": 1097.98
+    "updated_at": "2027-01-02T05:27:10Z",
+    "growth_velocity_stars_per_day": 1098.03
   },
   {
     "id": 1103012935,
@@ -111,9 +111,9 @@
     "owner": "openclaw",
     "html_url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-    "stars": 397248,
-    "forks": 83366,
-    "open_issues": 10128,
+    "stars": 397277,
+    "forks": 83374,
+    "open_issues": 9736,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -126,8 +126,8 @@
     ],
     "license": "MIT",
     "created_at": "2025-11-24T10:16:47Z",
-    "updated_at": "2027-01-01T19:32:34Z",
-    "growth_velocity_stars_per_day": 985.73
+    "updated_at": "2027-01-02T05:17:48Z",
+    "growth_velocity_stars_per_day": 985.8
   },
   {
     "id": 1136590548,
@@ -136,9 +136,9 @@
     "owner": "affaan-m",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 333050,
-    "forks": 48442,
-    "open_issues": 346,
+    "stars": 333243,
+    "forks": 48487,
+    "open_issues": 355,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -152,8 +152,8 @@
     ],
     "license": "MIT",
     "created_at": "2026-01-18T00:51:51Z",
-    "updated_at": "2027-01-01T19:37:01Z",
-    "growth_velocity_stars_per_day": 957.04
+    "updated_at": "2027-01-02T05:31:16Z",
+    "growth_velocity_stars_per_day": 954.85
   },
   {
     "id": 1183888342,
@@ -162,9 +162,9 @@
     "owner": "stablyai",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 229673,
-    "forks": 15044,
-    "open_issues": 15426,
+    "stars": 230247,
+    "forks": 15089,
+    "open_issues": 15619,
     "language": "TypeScript",
     "topics": [
       "ade",
@@ -190,8 +190,8 @@
     ],
     "license": "MIT",
     "created_at": "2026-03-17T03:28:57Z",
-    "updated_at": "2027-01-01T19:35:32Z",
-    "growth_velocity_stars_per_day": 791.98
+    "updated_at": "2027-01-02T05:31:04Z",
+    "growth_velocity_stars_per_day": 791.23
   },
   {
     "id": 1073224795,
@@ -200,8 +200,8 @@
     "owner": "obra",
     "html_url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
-    "stars": 346911,
-    "forks": 30749,
+    "stars": 347071,
+    "forks": 30757,
     "open_issues": 257,
     "language": "Shell",
     "topics": [
@@ -216,8 +216,8 @@
     ],
     "license": "MIT",
     "created_at": "2025-10-09T19:45:18Z",
-    "updated_at": "2027-01-01T19:35:46Z",
-    "growth_velocity_stars_per_day": 774.35
+    "updated_at": "2027-01-02T05:27:31Z",
+    "growth_velocity_stars_per_day": 772.99
   },
   {
     "id": 1024554267,
@@ -226,9 +226,9 @@
     "owner": "NousResearch",
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 278751,
-    "forks": 64112,
-    "open_issues": 55696,
+    "stars": 278855,
+    "forks": 64173,
+    "open_issues": 55456,
     "language": "Python",
     "topics": [
       "ai",
@@ -247,8 +247,8 @@
     ],
     "license": "NOASSERTION",
     "created_at": "2025-07-22T22:22:28Z",
-    "updated_at": "2027-01-01T19:35:19Z",
-    "growth_velocity_stars_per_day": 528.94
+    "updated_at": "2027-01-02T05:31:23Z",
+    "growth_velocity_stars_per_day": 528.13
   },
   {
     "id": 1061953414,
@@ -257,8 +257,8 @@
     "owner": "anthropics",
     "html_url": "https://github.com/anthropics/skills",
     "description": "Public repository for Agent Skills",
-    "stars": 214252,
-    "forks": 25002,
+    "stars": 214337,
+    "forks": 25009,
     "open_issues": 1698,
     "language": "Python",
     "topics": [
@@ -266,8 +266,8 @@
     ],
     "license": "N/A",
     "created_at": "2025-09-22T15:53:31Z",
-    "updated_at": "2027-01-01T19:32:10Z",
-    "growth_velocity_stars_per_day": 459.77
+    "updated_at": "2027-01-02T05:29:50Z",
+    "growth_velocity_stars_per_day": 459.95
   },
   {
     "id": 975734319,
@@ -276,15 +276,15 @@
     "owner": "anomalyco",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 238620,
-    "forks": 33136,
-    "open_issues": 3847,
+    "stars": 238752,
+    "forks": 33153,
+    "open_issues": 3859,
     "language": "Rust",
     "topics": [],
     "license": "MIT",
     "created_at": "2025-04-30T20:08:00Z",
-    "updated_at": "2027-01-01T19:32:38Z",
-    "growth_velocity_stars_per_day": 391.18
+    "updated_at": "2027-01-02T05:30:53Z",
+    "growth_velocity_stars_per_day": 390.76
   },
   {
     "id": 888092115,
@@ -293,9 +293,9 @@
     "owner": "microsoft",
     "html_url": "https://github.com/microsoft/markitdown",
     "description": "Python tool for converting files and office documents to Markdown.",
-    "stars": 205992,
-    "forks": 15924,
-    "open_issues": 1044,
+    "stars": 206062,
+    "forks": 15932,
+    "open_issues": 1047,
     "language": "Python",
     "topics": [
       "autogen",
@@ -308,8 +308,8 @@
     ],
     "license": "MIT",
     "created_at": "2024-11-13T19:56:40Z",
-    "updated_at": "2027-01-01T19:18:16Z",
-    "growth_velocity_stars_per_day": 264.77
+    "updated_at": "2027-01-02T05:21:06Z",
+    "growth_velocity_stars_per_day": 264.52
   },
   {
     "id": 787076358,
@@ -318,9 +318,9 @@
     "owner": "firecrawl",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 228142,
-    "forks": 11913,
-    "open_issues": 1325,
+    "stars": 228554,
+    "forks": 11928,
+    "open_issues": 1339,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -345,8 +345,8 @@
     ],
     "license": "AGPL-3.0",
     "created_at": "2024-04-15T21:02:29Z",
-    "updated_at": "2027-01-01T19:34:38Z",
-    "growth_velocity_stars_per_day": 230.45
+    "updated_at": "2027-01-02T05:31:11Z",
+    "growth_velocity_stars_per_day": 230.63
   },
   {
     "id": 132750724,
@@ -355,8 +355,8 @@
     "owner": "codecrafters-io",
     "html_url": "https://github.com/codecrafters-io/build-your-own-x",
     "description": "Master programming by recreating your favorite technologies from scratch.",
-    "stars": 572827,
-    "forks": 53363,
+    "stars": 572932,
+    "forks": 53370,
     "open_issues": 689,
     "language": "Markdown",
     "topics": [
@@ -369,8 +369,8 @@
     ],
     "license": "N/A",
     "created_at": "2018-05-09T12:03:18Z",
-    "updated_at": "2027-01-01T19:30:56Z",
-    "growth_velocity_stars_per_day": 181.33
+    "updated_at": "2027-01-02T05:30:40Z",
+    "growth_velocity_stars_per_day": 181.36
   },
   {
     "id": 54346799,
@@ -379,9 +379,9 @@
     "owner": "public-apis",
     "html_url": "https://github.com/public-apis/public-apis",
     "description": "A collective list of free APIs",
-    "stars": 507795,
-    "forks": 58172,
-    "open_issues": 4234,
+    "stars": 507865,
+    "forks": 58191,
+    "open_issues": 4252,
     "language": "Python",
     "topics": [
       "api",
@@ -400,8 +400,8 @@
     ],
     "license": "MIT",
     "created_at": "2016-03-20T23:49:42Z",
-    "updated_at": "2027-01-01T19:36:40Z",
-    "growth_velocity_stars_per_day": 128.95
+    "updated_at": "2027-01-02T05:25:51Z",
+    "growth_velocity_stars_per_day": 128.93
   },
   {
     "id": 28457823,
@@ -410,9 +410,9 @@
     "owner": "freeCodeCamp",
     "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 460790,
-    "forks": 46918,
-    "open_issues": 202,
+    "stars": 460808,
+    "forks": 46920,
+    "open_issues": 197,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -433,7 +433,7 @@
     ],
     "license": "BSD-3-Clause",
     "created_at": "2014-12-24T17:49:19Z",
-    "updated_at": "2027-01-01T19:36:22Z",
+    "updated_at": "2027-01-02T05:21:15Z",
     "growth_velocity_stars_per_day": 104.94
   },
   {
@@ -443,8 +443,8 @@
     "owner": "nilbuild",
     "html_url": "https://github.com/nilbuild/developer-roadmap",
     "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "stars": 374897,
-    "forks": 45560,
+    "stars": 374923,
+    "forks": 45562,
     "open_issues": 43,
     "language": "TypeScript",
     "topics": [
@@ -469,8 +469,8 @@
     ],
     "license": "NOASSERTION",
     "created_at": "2017-03-15T13:45:52Z",
-    "updated_at": "2027-01-01T19:36:52Z",
-    "growth_velocity_stars_per_day": 104.75
+    "updated_at": "2027-01-02T05:26:11Z",
+    "growth_velocity_stars_per_day": 104.76
   },
   {
     "id": 307260205,
@@ -479,9 +479,9 @@
     "owner": "yt-dlp",
     "html_url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 220083,
-    "forks": 19517,
-    "open_issues": 2767,
+    "stars": 220184,
+    "forks": 19526,
+    "open_issues": 2764,
     "language": "Python",
     "topics": [
       "cli",
@@ -494,7 +494,7 @@
     ],
     "license": "Unlicense",
     "created_at": "2020-10-26T04:22:55Z",
-    "updated_at": "2027-01-01T19:33:07Z",
+    "updated_at": "2027-01-02T05:29:43Z",
     "growth_velocity_stars_per_day": 97.47
   },
   {
@@ -504,9 +504,9 @@
     "owner": "EbookFoundation",
     "html_url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
-    "stars": 404674,
-    "forks": 67477,
-    "open_issues": 301,
+    "stars": 404685,
+    "forks": 67480,
+    "open_issues": 310,
     "language": "Python",
     "topics": [
       "books",
@@ -517,8 +517,8 @@
     ],
     "license": "CC-BY-4.0",
     "created_at": "2013-10-11T06:50:37Z",
-    "updated_at": "2027-01-01T19:33:10Z",
-    "growth_velocity_stars_per_day": 83.78
+    "updated_at": "2027-01-02T05:26:48Z",
+    "growth_velocity_stars_per_day": 83.79
   },
   {
     "id": 36633370,
@@ -527,8 +527,8 @@
     "owner": "awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 352199,
-    "forks": 16339,
+    "stars": 352326,
+    "forks": 16342,
     "open_issues": 0,
     "language": "Other",
     "topics": [
@@ -543,8 +543,8 @@
     ],
     "license": "NOASSERTION",
     "created_at": "2015-06-01T02:33:17Z",
-    "updated_at": "2027-01-01T19:20:39Z",
-    "growth_velocity_stars_per_day": 83.22
+    "updated_at": "2027-01-02T05:29:24Z",
+    "growth_velocity_stars_per_day": 83.23
   },
   {
     "id": 88011908,
@@ -553,9 +553,9 @@
     "owner": "practical-tutorials",
     "html_url": "https://github.com/practical-tutorials/project-based-learning",
     "description": "Curated list of project-based tutorials",
-    "stars": 292789,
-    "forks": 36999,
-    "open_issues": 235,
+    "stars": 292808,
+    "forks": 37002,
+    "open_issues": 236,
     "language": "Python",
     "topics": [
       "beginner-project",
@@ -569,8 +569,8 @@
     ],
     "license": "MIT",
     "created_at": "2017-04-12T05:07:46Z",
-    "updated_at": "2027-01-01T19:15:52Z",
-    "growth_velocity_stars_per_day": 82.45
+    "updated_at": "2027-01-02T05:26:44Z",
+    "growth_velocity_stars_per_day": 82.43
   },
   {
     "id": 193215554,
@@ -579,9 +579,9 @@
     "owner": "n8n-io",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 216231,
-    "forks": 62084,
-    "open_issues": 1210,
+    "stars": 216258,
+    "forks": 62093,
+    "open_issues": 1217,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -607,8 +607,8 @@
     ],
     "license": "NOASSERTION",
     "created_at": "2019-06-22T09:24:21Z",
-    "updated_at": "2027-01-01T19:29:04Z",
-    "growth_velocity_stars_per_day": 78.63
+    "updated_at": "2027-01-02T05:25:21Z",
+    "growth_velocity_stars_per_day": 78.64
   },
   {
     "id": 21289110,
@@ -617,8 +617,8 @@
     "owner": "vinta",
     "html_url": "https://github.com/vinta/awesome-python",
     "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 344068,
-    "forks": 29294,
+    "stars": 344166,
+    "forks": 29295,
     "open_issues": 21,
     "language": "Python",
     "topics": [
@@ -631,7 +631,7 @@
     ],
     "license": "NOASSERTION",
     "created_at": "2014-06-27T21:00:06Z",
-    "updated_at": "2027-01-01T19:31:30Z",
+    "updated_at": "2027-01-02T05:29:27Z",
     "growth_velocity_stars_per_day": 75.29
   },
   {
@@ -641,9 +641,9 @@
     "owner": "TheAlgorithms",
     "html_url": "https://github.com/TheAlgorithms/Python",
     "description": "All Algorithms implemented in Python",
-    "stars": 227091,
-    "forks": 51420,
-    "open_issues": 300,
+    "stars": 227092,
+    "forks": 51425,
+    "open_issues": 305,
     "language": "Python",
     "topics": [
       "algorithm",
@@ -663,7 +663,7 @@
     ],
     "license": "MIT",
     "created_at": "2016-07-16T09:44:01Z",
-    "updated_at": "2027-01-01T19:01:48Z",
+    "updated_at": "2027-01-02T05:23:25Z",
     "growth_velocity_stars_per_day": 59.43
   },
   {
@@ -673,9 +673,9 @@
     "owner": "521xueweihan",
     "html_url": "https://github.com/521xueweihan/HelloGitHub",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-    "stars": 200158,
-    "forks": 13651,
-    "open_issues": 2559,
+    "stars": 200232,
+    "forks": 13652,
+    "open_issues": 2566,
     "language": "Python",
     "topics": [
       "awesome",
@@ -685,8 +685,8 @@
     ],
     "license": "N/A",
     "created_at": "2016-05-04T06:24:11Z",
-    "updated_at": "2027-01-01T19:18:39Z",
-    "growth_velocity_stars_per_day": 51.4
+    "updated_at": "2027-01-02T05:31:19Z",
+    "growth_velocity_stars_per_day": 51.42
   },
   {
     "id": 10270250,
@@ -695,9 +695,9 @@
     "owner": "react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 251825,
-    "forks": 51937,
-    "open_issues": 1913,
+    "stars": 251836,
+    "forks": 51940,
+    "open_issues": 1918,
     "language": "JavaScript",
     "topics": [
       "declarative",
@@ -709,7 +709,7 @@
     ],
     "license": "MIT",
     "created_at": "2013-05-24T16:15:54Z",
-    "updated_at": "2027-01-01T19:20:38Z",
+    "updated_at": "2027-01-02T05:30:21Z",
     "growth_velocity_stars_per_day": 50.67
   },
   {
@@ -719,9 +719,9 @@
     "owner": "tensorflow",
     "html_url": "https://github.com/tensorflow/tensorflow",
     "description": "An Open Source Machine Learning Framework for Everyone",
-    "stars": 200538,
+    "stars": 200553,
     "forks": 76855,
-    "open_issues": 3727,
+    "open_issues": 3742,
     "language": "C++",
     "topics": [
       "deep-learning",
@@ -735,8 +735,8 @@
     ],
     "license": "Apache-2.0",
     "created_at": "2015-11-07T01:19:20Z",
-    "updated_at": "2027-01-01T18:03:13Z",
-    "growth_velocity_stars_per_day": 49.24
+    "updated_at": "2027-01-02T05:28:10Z",
+    "growth_velocity_stars_per_day": 49.23
   },
   {
     "id": 19415064,
@@ -745,9 +745,9 @@
     "owner": "ossu",
     "html_url": "https://github.com/ossu/computer-science",
     "description": "🎓 Path to a free self-taught education in Computer Science!",
-    "stars": 214216,
-    "forks": 26602,
-    "open_issues": 47,
+    "stars": 214229,
+    "forks": 26600,
+    "open_issues": 48,
     "language": "HTML",
     "topics": [
       "awesome-list",
@@ -757,8 +757,8 @@
     ],
     "license": "MIT",
     "created_at": "2014-05-04T00:18:39Z",
-    "updated_at": "2027-01-01T19:29:25Z",
-    "growth_velocity_stars_per_day": 46.32
+    "updated_at": "2027-01-02T05:20:41Z",
+    "growth_velocity_stars_per_day": 46.31
   },
   {
     "id": 2325298,
@@ -767,14 +767,14 @@
     "owner": "torvalds",
     "html_url": "https://github.com/torvalds/linux",
     "description": "Linux kernel source tree",
-    "stars": 258642,
-    "forks": 67055,
+    "stars": 258672,
+    "forks": 67074,
     "open_issues": 3,
     "language": "C",
     "topics": [],
     "license": "NOASSERTION",
     "created_at": "2011-09-04T22:48:12Z",
-    "updated_at": "2027-01-01T19:36:51Z",
+    "updated_at": "2027-01-02T04:54:13Z",
     "growth_velocity_stars_per_day": 46.21
   },
   {
@@ -784,9 +784,9 @@
     "owner": "avelino",
     "html_url": "https://github.com/avelino/awesome-go",
     "description": "A curated list of awesome Go frameworks, libraries and software",
-    "stars": 203368,
-    "forks": 13931,
-    "open_issues": 97,
+    "stars": 203448,
+    "forks": 13938,
+    "open_issues": 95,
     "language": "Go",
     "topics": [
       "awesome",
@@ -798,7 +798,7 @@
     ],
     "license": "MIT",
     "created_at": "2014-07-06T13:42:15Z",
-    "updated_at": "2027-01-01T19:29:29Z",
-    "growth_velocity_stars_per_day": 44.58
+    "updated_at": "2027-01-02T05:14:42Z",
+    "growth_velocity_stars_per_day": 44.6
   }
 ]
